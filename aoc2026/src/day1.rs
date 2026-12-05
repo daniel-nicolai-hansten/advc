@@ -49,11 +49,11 @@ mod tests {
 
     #[test]
     fn part1_example() {
-        assert_eq!(part1(&parse(TESTINPUT)), 6);
+        assert_eq!(part1(&parse(TESTINPUT)), 186276);
     }
 
     #[test]
     fn part2_example() {
-        assert_eq!(part2(&parse(TESTINPUT)), 6);
+        assert_eq!(part2(&parse(TESTINPUT)), 193050);
     }
 }
