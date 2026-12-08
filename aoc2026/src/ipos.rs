@@ -1,6 +1,6 @@
 #![allow(dead_code)]
 pub type IPos = (i32, i32);
-
+#[allow(non_camel_case_types)]
 pub trait iCoord {
     fn x(&self) -> i32;
     fn y(&self) -> i32;
